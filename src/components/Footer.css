@@ -1,0 +1,180 @@
+.footerobsi {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 30px 20px;
+  box-sizing: border-box;
+}
+
+.footersol,
+.footerorta,
+.footersag {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  margin-bottom: 30px;
+}
+
+.footer-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-direction: row; 
+}
+
+.footer-item i {
+  font-size: 22px;
+  background-color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+}
+.footer-item h4,
+.footer-item2 h5 {
+  color: white;
+  margin: 25px;
+}
+
+.footer-item h5 {
+  margin: 0px;
+  padding: 0px;
+  color: white;
+  font-weight: 700;
+}
+
+
+.footerorta {
+  display: flex;
+  gap: 40px;
+}
+
+.footerorta ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerorta ul li {
+  color: white;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footersag i {
+  font-size: 22px;
+  background-color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  margin: 5px;
+}
+
+.footerson {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.footerson ul {
+  list-style: none;
+  display: flex;
+  padding: 0;
+  margin: 0;
+  gap: 10px;
+}
+
+.footerson ul i {
+  font-size: 15px;
+  background-color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+}
+
+.footerson ul i a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.footerson h5 {
+  color: white;
+  font-size: 22px;
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .footerobsi {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footerorta {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footersag {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .footerobsi {
+    padding: 20px 10px;
+  }
+
+  .footer-item i {
+    padding: 10px 16px;
+    font-size: 18px;
+  }
+
+  .footerorta ul li {
+    font-size: 0.9rem;
+  }
+
+  .footersag i {
+    padding: 10px 16px;
+    font-size: 18px;
+  }
+
+  .footerson ul i {
+    padding: 10px 16px;
+    font-size: 18px;
+  }
+
+  .footerson h5 {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerobsi {
+    padding: 15px 5px;
+  }
+
+  .footer-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-item h5 {
+    padding-left: 0;
+    margin-top: 10px;
+  }
+
+  .footerorta {
+    gap: 10px;
+  }
+
+  .footersag {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .footerson ul {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}

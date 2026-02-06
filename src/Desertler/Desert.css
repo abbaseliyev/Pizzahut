@@ -1,0 +1,94 @@
+.deseertfoto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #000; 
+}
+
+.desertfood {
+  background-color: #111;
+  color: #fff;
+  border-radius: 12px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+}
+
+.desertimg img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+}
+
+.desertfood h3 {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.desertfood p {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+  .desertfood {
+    width: 220px;
+    padding: 12px;
+  }
+
+  .desertfood h3 {
+    font-size: 1.1rem;
+  }
+
+  .desertfood p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .deseertfoto {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .desertfood {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .desertfood h3 {
+    font-size: 1rem;
+  }
+
+  .desertfood p {
+    font-size: 0.9rem;
+  }
+}
+.desert-page {
+  background-color: #000;
+}
+
+.desert-title {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 2rem;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .desert-title {
+    font-size: 1.5rem;
+    padding: 15px 0;
+  }
+}

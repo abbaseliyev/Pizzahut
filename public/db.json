@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "type": "pizza",
+    "img": "./images/marqarita.webp",
+    "title": "Marqarita",
+    "about": "Tomat sousu, ekstra mozarella pendiri, pomidor",
+    "price": "7 Azn"
+  },
+  {
+    "id": 2,
+    "type": "pizza",
+    "img": "./images/peperon.webp",
+    "title": "Peperon",
+    "about": "Tomat sousu, Mozzarella pendiri, Pepperoni, Şampinyon göbələyi",
+    "price": "10 Azn"
+  },
+  {
+    "id": 3,
+    "type": "pizza",
+    "img": "./images/sezar.webp",
+    "title": "Sezar",
+    "about": "Sezar, Çiken korn, Pepperoni, Toyuq, Göbələk",
+    "price": "8 Azn"
+  },
+  {
+    "id": 4,
+    "type": "pizza",
+    "img": "./images/spays.webp",
+    "title": "Spays",
+    "about": "Tomat sousu, mozarella pendiri, toyuğun sinə əti, pomidor, xalapenyo bibəri",
+    "price": "10 Azn"
+  },
+  {
+    "id": 5,
+    "type": "pizza",
+    "img": "./images/diablo.webp",
+    "title": "Diablo",
+    "about": "Mozarella pendiri, Pepperoni, xalapenyo bibəri, pomidor, toyuğun sinə əti",
+    "price": "12 Azn"
+  },
+  {
+    "id": 6,
+    "type": "qelyan",
+    "img": "kartoffriimg",
+    "title": "Kartof fri",
+    "price": "4 Azn"
+  },
+  {
+    "id": 7,
+    "type": "qelyan",
+    "img": "nagetsler",
+    "title": "Nagetsler",
+    "price": "4 Azn"
+  },
+  {
+    "id": 8,
+    "type": "qelyan",
+    "img": "hutdogsimg",
+    "title": "Hutdogs",
+    "price": "3 Azn"
+  },
+  {
+    "id": 9,
+    "type": "qelyan",
+    "img": "toyuqqanadlari",
+    "title": "Toyuq Qanadları",
+    "price": "5 Azn"
+  },
+  {
+    "id": 10,
+    "type": "qelyan",
+    "img": "hutroll",
+    "title": "Hutroll",
+    "price": "4 Azn"
+  },
+  {
+    "id": 11,
+    "type": "sous",
+    "img": "sousimg",
+    "title": "Sarımsaqlı sous",
+    "price": "0.7 Azn"
+  },
+  {
+    "id": 12,
+    "type": "sous",
+    "img": "pendrliimg",
+    "title": "Pendirli sous",
+    "price": "0.7 Azn"
+  },
+  {
+    "id": 13,
+    "type": "sous",
+    "img": "ketchupimg",
+    "title": "Ketchup sous",
+    "price": "0.7 Azn"
+  },
+  {
+    "id": 14,
+    "type": "sous",
+    "img": "bbqimg",
+    "title": "BBQ sous",
+    "price": "0.7 Azn"
+  },
+  {
+    "id": 15,
+    "type": "ickiler",
+    "img": "latte",
+    "title": "latte",
+    "price": "4 Azn"
+  },
+  {
+    "id": 16,
+    "type": "ickiler",
+    "img": "cappuccino",
+    "title": "Kappucino",
+    "price": "4 Azn"
+  },
+  {
+    "id": 17,
+    "type": "ickiler",
+    "img": "qaracay",
+    "title": "Qara-cay",
+    "price": "2 Azn"
+  },
+  {
+    "id": 18,
+    "type": "ickiler",
+    "img": "sprite",
+    "title": "Sprite",
+    "price": "3 Azn"
+  },
+  {
+    "id": 19,
+    "type": "ickiler",
+    "img": "cola",
+    "title": "Cola",
+    "price": "3 Azn"
+  },
+  {
+    "id": 20,
+    "type": "ickiler",
+    "img": "fanta",
+    "title": "Fanta",
+    "price": "3 Azn"
+  },
+  {
+    "id": 21,
+    "type": "ickiler",
+    "img": "bonaqua",
+    "title": "Bonaqua",
+    "price": "2 Azn"
+  },
+  {
+    "id": 22,
+    "type": "ickiler",
+    "img": "ayran",
+    "title": "Ayran",
+    "price": "2 Azn"
+  },
+  {
+    "id": 23,
+    "type": "desert",
+    "img": "brauni",
+    "title": "Brauni",
+    "price": "5 Azn"  
+  }
+]

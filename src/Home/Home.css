@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-header {
+  background-color: #000;
+  padding: 40px 20px;
+  text-align: center;
+}
+.Homecard{
+  background-color: black;
+}
+.furset-font {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: 2rem;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.sek {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  margin: 30px auto 0;
+  display: block;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .furset-font {
+    font-size: 1.3rem;
+  }
+
+  .sek {
+    margin-top: 20px;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  .furset-font {
+    font-size: 1.6rem;
+  }
+}

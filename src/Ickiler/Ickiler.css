@@ -1,0 +1,72 @@
+.ickiler-page {
+  background-color: #000;
+}
+
+.desert-title {
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  padding: 25px 0;
+  letter-spacing: 2px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  
+}
+
+.ickilerfoto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.ickifood {
+  background-color: #111;
+  color: #fff;
+  width: 220px;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+
+.ickiimg img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.ickifood h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.ickifood p {
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+
+}
+
+@media (max-width: 1024px) {
+  .ickifood {
+    width: 200px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ickilerfoto {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .ickifood {
+    width: 90%;
+  }
+
+  .desert-title {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,140 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.pizzafoto {
+  padding: 40px;
+  background-color: black;
+}
+.pizzafoto h2{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: white;
+  margin-left: 750px;
+}
+.pizzafoto h3{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+  color: white;
+}
+.pizzafoto p{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+color: white;
+}
+.pizzafoto h4 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;  
+}
+
+.pizza-list {
+  display: grid;
+  gap: 20px;
+}
+
+.pizzafood {
+  border: 2px solid #433f3f;
+  margin-top: 10px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+}
+.pizzafood button{
+  text-decoration: none;
+  background-color: black;
+  padding: 5px 36px ;
+  color: aliceblue;
+}
+
+.pizzaimg img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.pizzafood h3 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+  margin: 10px 0;
+}
+
+.pizzafood span {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-weight: bold;
+  color: #e63946;
+}
+
+
+
+
+
+
+
+
+
+
+ /* Ümumi reset */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* 
+.pizzafoto {
+  padding: 40px 80px;
+  background-color: #0f0f0f;
+  min-height: 100vh;
+}
+
+.pizzafoto h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #fff;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.pizza-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.pizzafood {
+  background-color: #1c1c1c;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 260px;
+}
+
+.pizzafood:hover {
+  transform: translateY(-8px);
+}
+
+.pizzaimg img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.pizzafood h3 {
+  margin: 15px 0 8px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.pizzafood span {
+  font-weight: bold;
+  color: #e63946;
+  font-size: 16px;
+}

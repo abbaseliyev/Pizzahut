@@ -1,0 +1,43 @@
+.sousfoto {
+    background-color: rgb(0, 0, 0);
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+.sousfood {
+  background-color: #111;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+
+.sousimg {
+  width: 100%;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.sousimg img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.sousfood h3 {
+  font-size: 16px;
+  margin: 8px 0 5px;
+  color: #ffffff;
+}
+
+.sousfood p {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  
+}
